@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Мышь проводная — ТехноСклад</title>
+
+    <!-- Bootstrap подключается через CDN. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Собственный файл подключается после Bootstrap. -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+    <!-- Навигация Bootstrap используется на этой странице тоже. -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">ТехноСклад</a>
+
+            <!-- Кнопка сворачивания навигации для мобильных экранов. -->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu"
+                    aria-controls="mainMenu"
+                    aria-expanded="false"
+                    aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Ссылки меню и кнопка вопроса. -->
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="product.html">Товар</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Заказ</a>
+                    </li>
+                </ul>
+
+                <!-- Эта кнопка открывает модальное окно. -->
+                <button class="btn btn-outline-primary" type="button"
+                        data-bs-toggle="modal"
+                        data-bs-target="#orderModal">
+                    Быстрый вопрос
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Основная часть страницы товара. -->
+    <main class="container my-4">
+        <div class="alert alert-info" role="alert">
+            Это простая демонстрационная страница одного товара.
+        </div>
+
+        <!-- Сетка делит страницу на блок товара и блок с описанием. -->
+        <div class="row g-3">
+            <div class="col-12 col-md-5">
+                <div class="card">
+                    <div class="card-body">
+                        <!-- Заглушка используется вместо настоящей фотографии. -->
+                        <div class="product-picture product-picture-large">
+                            Место для изображения товара
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-7">
+                <span class="badge text-bg-success">Есть в наличии</span>
+                <h1 class="mt-2">Мышь проводная USB</h1>
+
+                <p>
+                    Простая проводная мышь для обычного домашнего или учебного компьютера.
+                    Подключается через USB-порт.
+                </p>
+
+                <h2 class="h4">Цена: 850 ₽</h2>
+
+                <h3 class="h5 mt-4">Характеристики</h3>
+                <ul>
+                    <li>Подключение: USB</li>
+                    <li>Тип: проводная</li>
+                    <li>Цвет: чёрный</li>
+                    <li>Количество кнопок: 3</li>
+                </ul>
+
+                <!-- Кнопки ведут к форме заказа и открывают модальное окно. -->
+                <a class="btn btn-primary" href="order.html">Оформить заказ</a>
+                <button class="btn btn-secondary" type="button"
+                        data-bs-toggle="modal"
+                        data-bs-target="#orderModal">
+                    Задать вопрос
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальное окно Bootstrap. -->
+    <div class="modal fade" id="orderModal" tabindex="-1"
+         aria-labelledby="orderModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="orderModalLabel">Быстрый вопрос</h2>
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Закрыть">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Чтобы оставить заявку, откройте страницу заказа.</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Закрыть
+                    </button>
+                    <a class="btn btn-primary" href="order.html">Открыть форму</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Этот файл Bootstrap включает JavaScript для модального окна и меню. -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

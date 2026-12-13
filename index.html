@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Главная — ТехноСклад</title>
+
+    <!-- Подключаем Bootstrap с CDN, чтобы использовать его готовые стили. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Подключаем собственный CSS после Bootstrap. -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+    <!-- Навигация Bootstrap. На маленьком экране она сворачивается в кнопку. -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+        <div class="container">
+
+            <!-- Логотип здесь сделан обычным текстом. -->
+            <a class="navbar-brand" href="index.html">ТехноСклад</a>
+
+            <!-- Эта кнопка открывает и закрывает мобильное меню. -->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu"
+                    aria-controls="mainMenu"
+                    aria-expanded="false"
+                    aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Ссылки меню находятся внутри этого блока. -->
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Товар</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Заказ</a>
+                    </li>
+                </ul>
+
+                <!-- Эта кнопка открывает модальное окно Bootstrap. -->
+                <button class="btn btn-outline-primary" type="button"
+                        data-bs-toggle="modal"
+                        data-bs-target="#orderModal">
+                    Быстрый вопрос
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный блок страницы сделан с помощью сетки Bootstrap. -->
+    <section class="container my-4">
+        <div class="row g-3 align-items-center">
+            <div class="col-12 col-md-8">
+                <h1>Магазин компьютерных аксессуаров</h1>
+                <p>
+                    Здесь собраны простые товары для компьютера.
+                    Это учебная версия сайта интернет-магазина.
+                </p>
+                <a class="btn btn-primary" href="catalog.html">Перейти в каталог</a>
+                <a class="btn btn-secondary" href="order.html">Оставить заявку</a>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="border p-3">
+                    <h2 class="h5">Информация о магазине</h2>
+                    <p>Товары можно посмотреть в каталоге.</p>
+                    <span class="badge text-bg-secondary">Учебный проект</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сообщение пользователю сделано компонентом alert. -->
+    <section class="container my-4">
+        <div class="alert alert-info" role="alert">
+            Для оформления заявки перейдите на страницу заказа.
+        </div>
+    </section>
+
+    <!-- Преимущества расположены в колонках Bootstrap. -->
+    <section class="container my-4">
+        <h2>Преимущества</h2>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Простой каталог</h3>
+                        <p class="card-text">Товары собраны на одной странице.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Есть форма заказа</h3>
+                        <p class="card-text">Можно оставить контактные данные.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="h5 card-title">Адаптивная сетка</h3>
+                        <p class="card-text">Колонки меняются на маленьком экране.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карточки популярных товаров сделаны компонентом card. -->
+    <section class="container my-4">
+        <h2>Популярные товары</h2>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <!-- Это простая заглушка вместо фотографии товара. -->
+                        <div class="product-picture mb-3">Мышь USB</div>
+
+                        <span class="badge text-bg-success">Есть в наличии</span>
+                        <h3 class="h5 card-title mt-2">Мышь проводная</h3>
+                        <p class="card-text">Обычная компьютерная мышь с USB-подключением.</p>
+                        <p><strong>850 ₽</strong></p>
+
+                        <a class="btn btn-primary" href="product.html">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <!-- Здесь также используется заглушка вместо картинки. -->
+                        <div class="product-picture mb-3">Клавиатура</div>
+
+                        <span class="badge text-bg-secondary">Товар</span>
+                        <h3 class="h5 card-title mt-2">Клавиатура USB</h3>
+                        <p class="card-text">Простая клавиатура для компьютера.</p>
+                        <p><strong>1 500 ₽</strong></p>
+
+                        <a class="btn btn-primary" href="product.html">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <!-- Надпись показывает, где могла бы быть фотография. -->
+                        <div class="product-picture mb-3">Наушники</div>
+
+                        <span class="badge text-bg-warning">Популярное</span>
+                        <h3 class="h5 card-title mt-2">Наушники</h3>
+                        <p class="card-text">Проводные наушники для компьютера.</p>
+                        <p><strong>2 200 ₽</strong></p>
+
+                        <a class="btn btn-primary" href="product.html">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accordion — дополнительный компонент Bootstrap. -->
+    <section class="container my-4">
+        <h2>Частые вопросы</h2>
+
+        <div class="accordion" id="questions">
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <!-- Эта кнопка раскрывает ответ на вопрос. -->
+                    <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#answerOne"
+                            aria-expanded="true"
+                            aria-controls="answerOne">
+                        Как оформить заказ?
+                    </button>
+                </h3>
+
+                <!-- Ответ открывается и закрывается по нажатию на кнопку. -->
+                <div id="answerOne" class="accordion-collapse collapse show"
+                     data-bs-parent="#questions">
+                    <div class="accordion-body">
+                        Перейдите на страницу заказа и заполните форму.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <!-- Вторая кнопка открывает второй ответ. -->
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#answerTwo"
+                            aria-expanded="false"
+                            aria-controls="answerTwo">
+                        Можно ли задать вопрос?
+                    </button>
+                </h3>
+
+                <div id="answerTwo" class="accordion-collapse collapse"
+                     data-bs-parent="#questions">
+                    <div class="accordion-body">
+                        Да, для этого можно нажать кнопку «Быстрый вопрос».
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно открывается кнопкой в навигации. -->
+    <div class="modal fade" id="orderModal" tabindex="-1"
+         aria-labelledby="orderModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="orderModalLabel">Быстрый вопрос</h2>
+
+                    <!-- Эта кнопка закрывает модальное окно. -->
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Закрыть">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <p>Для отправки полной заявки перейдите на страницу заказа.</p>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Закрыть
+                    </button>
+                    <a class="btn btn-primary" href="order.html">Открыть форму</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap Bundle нужен для меню, модального окна и accordion. -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
