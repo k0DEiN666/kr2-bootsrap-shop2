@@ -56,7 +56,7 @@ Bootstrap подключён через CDN.
 
 ## GitHub Pages
 
-Проект пока не опубликован через GitHub Pages.
+[Ссылка на GitHub Pages.](https://k0dein666.github.io/kr2-bootsrap-shop2/)
 
 ## Данные студента
 
